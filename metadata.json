@@ -1,0 +1,9 @@
+
+{
+  "name": "Sofía - Voice AI",
+  "description": "Asistente virtual con personalidad marplatense, geolocalización y noticias en tiempo real.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
